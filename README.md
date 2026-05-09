@@ -42,7 +42,7 @@ Reading stack traces is slow. `log-doctor` does the first pass for you:
 
 ## Status
 
-`log-doctor` is in active development. Phase milestones are tracked in [`docs/ROADMAP.md`](docs/ROADMAP.md). The public API in this README reflects the **target v1.0** surface — some methods may be stubbed in pre-1.0 releases. Check `package.json` version and the [Roadmap](#roadmap) section below for what works in your installed version.
+`log-doctor` is in active development. The public API in this README reflects the **target v1.0** surface — some methods may be stubbed in pre-1.0 releases. Check `package.json` version and the [Roadmap](#roadmap) section below for what works in your installed version.
 
 ---
 
@@ -449,8 +449,6 @@ doctor.cache.clear();
 
 ## Roadmap
 
-See [`docs/ROADMAP.md`](docs/ROADMAP.md) for the full phase plan. Headline:
-
 | Phase | Status |
 |---|---|
 | 1. Project Setup | ✅ Done |
@@ -468,7 +466,7 @@ See [`docs/ROADMAP.md`](docs/ROADMAP.md) for the full phase plan. Headline:
 
 ## Contributing
 
-Issues and PRs welcome. See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the layer-by-layer design before submitting changes.
+Issues and PRs welcome.
 
 ---
 
