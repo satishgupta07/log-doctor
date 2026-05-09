@@ -1,0 +1,7 @@
+test/
+examples/
+docs/
+.env
+.env.local
+coverage/
+.gitignore

@@ -1,0 +1,45 @@
+{
+  "name": "log-doctor",
+  "version": "0.1.0",
+  "description": "AI-powered log analyzer — diagnose errors instantly using Groq",
+  "main": "src/index.js",
+  "bin": {
+    "log-doctor": "src/cli.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "log",
+    "error",
+    "ai",
+    "debug",
+    "groq",
+    "llama",
+    "analyzer",
+    "diagnostics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "jest": "^30.3.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/test/**/*.test.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "chalk": "^4.1.2",
+    "chokidar": "^5.0.0"
+  }
+}
