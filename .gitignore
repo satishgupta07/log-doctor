@@ -4,4 +4,5 @@ node_modules/
 dist/
 coverage/
 *.log
+!test/fixtures/*.log
 .DS_Store
